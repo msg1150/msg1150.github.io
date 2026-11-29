@@ -1,0 +1,55 @@
+[
+  {
+    "slug": "openworld",
+    "name": "OpenWorld",
+    "category": "브라우저 3D 기술 프로토타입",
+    "description": "넓은 지형을 탐험하며 빛의 이정표를 찾고, 브라우저에 진행 상태를 저장하는 싱글플레이 데모입니다.",
+    "technologies": ["TypeScript", "Babylon.js", "WebGPU", "WebGL2"],
+    "playUrl": "https://openworld.goldenshift.workers.dev/",
+    "playLabel": "OpenWorld 플레이 (PC)",
+    "image": {
+      "file": "landscape-valley.webp",
+      "width": 1440,
+      "height": 900,
+      "alt": "OpenWorld에서 탐험가가 풀과 나무가 있는 골짜기를 바라보는 실제 플레이 화면",
+      "caption": "절차 생성 지형과 탐험 화면"
+    },
+    "features": [
+      {
+        "title": "지형 청크 스트리밍",
+        "text": "이동 방향의 청크를 미리 준비하고 가까운 지형을 더 세밀하게 표시합니다. 지형 데이터는 Web Worker에서 생성하고, 화면에 올리는 작업은 프레임당 1개 청크로 제한합니다."
+      },
+      {
+        "title": "렌더링 경로 비교",
+        "text": "개발 도구(F2)에서 Babylon.js 기본 경로와 커스텀 Frame Graph를 같은 탐험 경로로 실행합니다. 프레임 시간, 드로우콜, 청크 생성과 업로드 시간을 확인할 수 있습니다."
+      }
+    ]
+  },
+  {
+    "slug": "formudoku",
+    "name": "FormuDoku",
+    "category": "브라우저 퍼즐 / AI 협업",
+    "description": "스도쿠 빈칸의 값을 구한 뒤, 주어진 숫자와 연산 기호를 조합해 그 값을 만드는 퍼즐입니다. 로그인 없이 튜토리얼을 시작할 수 있습니다.",
+    "technologies": ["JavaScript", "Cloudflare Workers", "D1"],
+    "playUrl": "https://formudoku.goldenshift.workers.dev/",
+    "playLabel": "FormuDoku 플레이",
+    "detailsUrl": "https://msg1150.github.io/ai-game-maker-portfolio/projects/formudoku/",
+    "image": {
+      "file": "formudoku-gameplay.webp",
+      "width": 1600,
+      "height": 1110,
+      "alt": "FormuDoku의 스도쿠 격자, 선택한 빈칸과 수식 재료 버튼이 보이는 실제 플레이 화면",
+      "caption": "빈칸을 선택하고 제공된 재료로 수식 조합"
+    },
+    "features": [
+      {
+        "title": "재료 생성과 수식 판정",
+        "text": "서버가 정답 수식에 필요한 재료를 넣은 뒤 섞어서 가능한 풀이를 보장합니다. 제출한 수식은 제공된 재료와 연산 순서에 따라 검증합니다."
+      },
+      {
+        "title": "설계와 구현",
+        "text": "직접 정한 풀이 가능성, 후보 메모, 점수 규칙을 바탕으로 ChatGPT와 구현했습니다. 같은 칸에서 더 높은 점수를 얻으면 기존 최고점과의 차이만 더합니다."
+      }
+    ]
+  }
+]
