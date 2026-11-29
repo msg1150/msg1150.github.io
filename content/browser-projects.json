@@ -7,6 +7,7 @@
     "technologies": ["TypeScript", "Babylon.js", "WebGPU", "WebGL2"],
     "playUrl": "https://openworld.goldenshift.workers.dev/",
     "playLabel": "OpenWorld 플레이 (PC)",
+    "repository": "https://github.com/msg1150/OpenWorld",
     "image": {
       "file": "landscape-valley.webp",
       "width": 1440,
@@ -33,7 +34,7 @@
     "technologies": ["JavaScript", "Cloudflare Workers", "D1"],
     "playUrl": "https://formudoku.goldenshift.workers.dev/",
     "playLabel": "FormuDoku 플레이",
-    "detailsUrl": "https://msg1150.github.io/ai-game-maker-portfolio/projects/formudoku/",
+    "repository": "https://github.com/msg1150/FormuDoku",
     "image": {
       "file": "formudoku-gameplay.webp",
       "width": 1600,

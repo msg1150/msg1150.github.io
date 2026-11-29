@@ -49,7 +49,7 @@ const heading = (no, title, label) => `<div class="section-heading"><div><span c
 function renderBrowserProjects() {
   const cards = browserProjects.map(project => {
     const features = project.features.map(({title, text}) => `<div><dt>${e(title)}</dt><dd>${e(text)}</dd></div>`).join('');
-    const details = project.detailsUrl ? ext(project.detailsUrl, 'AI 협업 기록', 'button button-outline') : '';
+    const source = ext(project.repository, 'GitHub 코드', 'button button-outline');
     return `<article class="browser-project" id="project-${e(project.slug)}">
       ${figure(project, project.image)}
       <div class="browser-project-copy">
@@ -58,7 +58,7 @@ function renderBrowserProjects() {
         <p class="browser-project-stack">${e(project.technologies.join(' / '))}</p>
         <p>${e(project.description)}</p>
         <dl class="browser-project-features">${features}</dl>
-        <div class="browser-project-actions">${ext(project.playUrl, project.playLabel, 'button button-dark')}${details}</div>
+        <div class="browser-project-actions">${ext(project.playUrl, project.playLabel, 'button button-dark')}${source}</div>
       </div>
     </article>`;
   }).join('');
