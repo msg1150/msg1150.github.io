@@ -63,25 +63,29 @@ ul,ol{padding-left:22px}li+li{margin-top:10px}
 .project-list{display:grid;gap:30px}
 .browser-projects{padding-top:0;scroll-margin-top:16px}
 .browser-projects .section-heading{margin-bottom:24px}
-.browser-project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
-.browser-project{display:flex;flex-direction:column;min-width:0;border:1px solid var(--line);border-radius:4px;background:var(--white)}
-.browser-project>figure{margin:0}
-.browser-project .image-link{display:block;border-radius:3px 3px 0 0;background:#171e2b}
-.browser-project .image-link img{width:100%;aspect-ratio:8/5;object-fit:contain}
-.browser-project figcaption{margin:0;padding:8px 22px;border-bottom:1px solid var(--line);color:var(--muted)}
-.browser-project-copy{display:flex;flex:1;flex-direction:column;gap:12px;padding:22px}
-.browser-project-copy .eyebrow{color:var(--accent-text)}
-.browser-project-copy h3{font-size:28px;letter-spacing:-.035em}
-.browser-project-copy>p:not(.eyebrow){font-size:14px}
+.browser-project-grid{display:grid;gap:24px}
+.browser-project{display:grid;grid-template:"intro media" auto "copy media" 1fr / minmax(0,1fr) minmax(0,1fr);align-items:start;gap:20px clamp(20px,4vw,48px);padding:clamp(18px,3vw,32px);border:1px solid var(--line);border-radius:4px;background:var(--white)}
+.browser-project-media{grid-area:media;display:grid;gap:16px;min-width:0}
+.browser-project-media .animation-gallery{margin:0}
+.browser-project-media .animation-viewport{--media-max-height:380px}
+.browser-project-media .media-gallery .image-link{height:clamp(130px,19vw,212px)}
+.browser-project-media .media-gallery .image-link img{max-height:100%}
+.browser-project figcaption{color:var(--muted)}
+.browser-project-intro,.browser-project-copy{display:flex;min-width:0;flex-direction:column;gap:12px}
+.browser-project-intro{grid-area:intro}
+.browser-project-copy{grid-area:copy}
+.browser-project-intro .eyebrow{color:var(--accent-text)}
+.browser-project-intro h3{font-size:28px;letter-spacing:-.035em}
+.browser-project-intro>p:not(.eyebrow),.browser-project-copy>p{font-size:14px}
 .browser-project-stack{color:var(--muted)}
 .browser-project-features{display:grid;gap:14px;margin:0 0 4px;font-size:14px}
 .browser-project-features dt{color:var(--accent-text);font-weight:700}
 .browser-project-features dd{margin:2px 0 0;color:var(--muted)}
 .browser-project-features .code-links{margin-top:4px;font-size:13px}
 .browser-project-contribution{color:var(--muted)}
-.browser-project-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
+.browser-project-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
 .browser-project-actions .button{gap:10px;padding-inline:14px}
-@media(max-width:700px){.browser-project-grid{grid-template-columns:minmax(0,1fr);gap:16px}.browser-project-copy{padding:18px}.browser-project figcaption{padding-inline:18px}}
+@media(max-width:760px){.browser-project-grid{gap:16px}.browser-project{grid-template:"intro" "media" "copy" / minmax(0,1fr)}}
 .project-card{display:grid;grid-template-columns:1.06fr 1fr;background:#eeefe9;border:1px solid var(--line);border-radius:4px;overflow:hidden}
 .project-cover{position:relative;overflow:hidden;min-height:345px;background:#222}
 .project-cover>img{height:100%;width:100%;object-fit:cover;transition:transform .45s}
@@ -321,6 +325,10 @@ details[open]>summary .when-closed,details:not([open])>summary .when-open{displa
 .project-overview-copy .project-actions .inline-link{margin-left:0}
 .project-overview-copy .project-facts{grid-template-columns:1fr 1fr;border-bottom:0;padding:0;gap:20px}
 .project-exhibition{color:var(--accent-text);font-weight:700}
+.project-exhibition a{text-decoration:underline;text-underline-offset:3px}
+.project-event{margin-top:28px;padding:24px 0;border-top:1px solid var(--line)}
+.project-event h2{font-size:clamp(20px,3vw,28px);letter-spacing:-.035em;margin-bottom:6px}
+.project-event .project-event-date{color:var(--accent-text);font-weight:700}
 .project-overview-media .project-banner{aspect-ratio:auto;max-height:560px;object-fit:contain}
 .project-layout{display:block}
 .project-toc{position:static;padding:0;margin-bottom:38px}

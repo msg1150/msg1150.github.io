@@ -9,13 +9,31 @@
     "playLabel": "OpenWorld 플레이 (PC)",
     "repository": "https://github.com/msg1150/OpenWorld",
     "codeRevision": "3d62439d5cc6f24821f1a4b016c257f7418c1aec",
-    "image": {
-      "file": "landscape-valley.webp",
-      "width": 1440,
-      "height": 900,
-      "alt": "OpenWorld에서 탐험가가 풀과 나무가 있는 골짜기를 바라보는 실제 플레이 화면",
-      "caption": "절차 생성 지형과 탐험 화면"
-    },
+    "animations": [{
+      "title": "호숫가 이정표 탐험",
+      "file": "openworld-landmark-20261130.gif",
+      "poster": "openworld-landmark-poster-20261130.webp",
+      "width": 736,
+      "height": 386,
+      "alt": "캐릭터가 초원을 달려 호숫가 이정표에 도착하고 빛을 기록하는 시연",
+      "caption": "이정표에 다가가 상호작용하면 발견 기록이 갱신됩니다."
+    }],
+    "images": [
+      {
+        "file": "openworld-perf-baseline-20261130.webp",
+        "width": 542,
+        "height": 1017,
+        "alt": "Babylon.js 기본 경로에서 프레임 시간과 청크 상태를 표시하는 F2 성능 패널",
+        "caption": "F2 성능 패널 / Babylon.js 기본 경로"
+      },
+      {
+        "file": "openworld-perf-custom-20261130.webp",
+        "width": 542,
+        "height": 1017,
+        "alt": "커스텀 Frame Graph 경로에서 프레임 시간과 청크 상태를 표시하는 F2 성능 패널",
+        "caption": "F2 성능 패널 / 커스텀 Frame Graph"
+      }
+    ],
     "features": [
       {
         "title": "이동 중 지형 생성 부하 분산",
@@ -45,13 +63,31 @@
     "repository": "https://github.com/msg1150/FormuDoku",
     "codeRevision": "a706985a11aa5bac1e1136b2f705c3d7635ea04c",
     "contribution": "풀이 가능성, 후보 메모, 점수 규칙을 직접 정하고 ChatGPT와 구현했습니다.",
-    "image": {
-      "file": "formudoku-gameplay.webp",
-      "width": 1600,
-      "height": 1110,
-      "alt": "FormuDoku의 스도쿠 격자, 선택한 빈칸과 수식 재료 버튼이 보이는 실제 플레이 화면",
-      "caption": "빈칸을 선택하고 제공된 재료로 수식 조합"
-    },
+    "animations": [{
+      "title": "캐주얼 모드의 정답과 오답 처리",
+      "file": "formudoku-number-rules-20261124.gif",
+      "poster": "formudoku-number-rules-poster-20261124.webp",
+      "width": 960,
+      "height": 650,
+      "alt": "일반 숫자 칸의 정답을 맞혀 점수가 오르고, 다른 칸에 오답을 넣어 목숨이 차감되는 시연",
+      "caption": "일반 숫자 칸은 정답 후 150점이 오르고 잠깁니다. 다른 칸에 오답을 넣으면 목숨이 줄어듭니다."
+    }],
+    "images": [
+      {
+        "file": "formudoku-gameplay.webp",
+        "width": 1600,
+        "height": 1110,
+        "alt": "FormuDoku의 스도쿠 격자, 선택한 빈칸과 수식 재료 버튼이 보이는 실제 플레이 화면",
+        "caption": "빈칸을 선택하고 주어진 재료로 수식 조합"
+      },
+      {
+        "file": "formudoku-mobile-20261124.webp",
+        "width": 1440,
+        "height": 2450,
+        "alt": "모바일 브라우저에서 보드와 하단 숫자 입력 패널을 함께 표시한 화면",
+        "caption": "모바일 / 보드와 하단 입력 패널"
+      }
+    ],
     "features": [
       {
         "title": "풀이가 있는 수식 재료 생성",

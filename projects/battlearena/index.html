@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f5f4f0"><title>BattleArena, 박장한 포트폴리오</title><meta name="description" content="조준, 투사체 충돌과 공간 포탈, 전투 NPC 특수 이동 경로 탐색, 레벨 배치 검증, 외부 데이터 편집 도구를 구현했습니다."><link rel="canonical" href="https://msg1150.github.io/projects/battlearena/"><meta property="og:type" content="website"><meta property="og:locale" content="ko_KR"><meta property="og:title" content="BattleArena, 박장한 포트폴리오"><meta property="og:description" content="조준, 투사체 충돌과 공간 포탈, 전투 NPC 특수 이동 경로 탐색, 레벨 배치 검증, 외부 데이터 편집 도구를 구현했습니다."><meta property="og:url" content="https://msg1150.github.io/projects/battlearena/"><meta property="og:image" content="https://msg1150.github.io/assets/battlearena/ppt-cover-db780c60.png"><meta name="twitter:card" content="summary_large_image"><link rel="icon" type="image/svg+xml" href="/assets/favicon.svg"><link rel="stylesheet" href="/assets/site.css?v=5e01425210"><script src="/assets/site.js?v=838a293ebe" defer></script></head><body id="top"><a class="skip-link" href="#main">본문으로 건너뛰기</a><header class="site-header"><div class="header-inner"><a class="wordmark" href="/" aria-label="박장한 포트폴리오 홈"><span class="brand-mark" aria-hidden="true">J.</span><span>박장한<span class="brand-role">GAME PROGRAMMER</span></span></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="주 메뉴 열기"><svg class="icon icon-menu" aria-hidden="true" focusable="false"
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f5f4f0"><title>BattleArena, 박장한 포트폴리오</title><meta name="description" content="조준, 투사체 충돌과 공간 포탈, 전투 NPC 특수 이동 경로 탐색, 레벨 배치 검증, 외부 데이터 편집 도구를 구현했습니다."><link rel="canonical" href="https://msg1150.github.io/projects/battlearena/"><meta property="og:type" content="website"><meta property="og:locale" content="ko_KR"><meta property="og:title" content="BattleArena, 박장한 포트폴리오"><meta property="og:description" content="조준, 투사체 충돌과 공간 포탈, 전투 NPC 특수 이동 경로 탐색, 레벨 배치 검증, 외부 데이터 편집 도구를 구현했습니다."><meta property="og:url" content="https://msg1150.github.io/projects/battlearena/"><meta property="og:image" content="https://msg1150.github.io/assets/battlearena/ppt-cover-db780c60.png"><meta name="twitter:card" content="summary_large_image"><link rel="icon" type="image/svg+xml" href="/assets/favicon.svg"><link rel="stylesheet" href="/assets/site.css?v=86de0f6153"><script src="/assets/site.js?v=297c61fd2f" defer></script></head><body id="top"><a class="skip-link" href="#main">본문으로 건너뛰기</a><header class="site-header"><div class="header-inner"><a class="wordmark" href="/" aria-label="박장한 포트폴리오 홈"><span class="brand-mark" aria-hidden="true">J.</span><span>박장한<span class="brand-role">GAME PROGRAMMER</span></span></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="주 메뉴 열기"><svg class="icon icon-menu" aria-hidden="true" focusable="false"
   xmlns="http://www.w3.org/2000/svg"
   width="24"
   height="24"
@@ -95,7 +95,39 @@
 >
   <path d="M12 5v14" />
   <path d="m19 12-7 7-7-7" />
-</svg></a></div><dl class="project-facts"><div><dt>전시</dt><dd class="project-exhibition">G-STAR 2026 전시 (예정)</dd></div><div><dt>개발 기간</dt><dd>2025.12 ~ 현재</dd></div><div><dt>프로젝트</dt><dd>3D 멀티플레이 슈팅<br>팀 프로젝트</dd></div><div><dt>담당 역할</dt><dd>게임플레이 / 제작 도구 프로그래밍</dd></div><div><dt>개발 환경</dt><dd>Unreal Engine 5.6.1<br>C++ / Unreal Engine 5 / Blueprint / .NET 8 WPF</dd></div></dl></div><div class="project-overview-media"><img class="project-banner portrait-banner" src="/assets/battlearena/ppt-cover-db780c60.png" alt="BattleArena 대표 이미지" width="703" height="1153"></div></div><div class="project-scope"><div><h3>핵심 구현 5개</h3><ol><li><a href="#combat">전투 시스템 <svg class="icon icon-down" aria-hidden="true" focusable="false"
+</svg></a></div><dl class="project-facts"><div><dt>전시</dt><dd class="project-exhibition"><a href="#gstar-2026">G-STAR 2026 참가 및 현장 시연</a></dd></div><div><dt>개발 기간</dt><dd>2025.12 ~ 현재</dd></div><div><dt>프로젝트</dt><dd>3D 멀티플레이 슈팅<br>팀 프로젝트</dd></div><div><dt>담당 역할</dt><dd>게임플레이 / 제작 도구 프로그래밍</dd></div><div><dt>개발 환경</dt><dd>Unreal Engine 5.6.1<br>C++ / Unreal Engine 5 / Blueprint / .NET 8 WPF</dd></div></dl></div><div class="project-overview-media"><img class="project-banner portrait-banner" src="/assets/battlearena/ppt-cover-db780c60.png" alt="BattleArena 대표 이미지" width="703" height="1153"></div></div><section id="gstar-2026" class="project-event" aria-labelledby="gstar-2026-title">
+    <div class="implementation-row has-media"><div class="implementation-copy"><h2 id="gstar-2026-title">G-STAR 2026 현장 시연</h2><p class="project-event-date">2026년 11월 / 부산 벡스코</p><p>BattleArena 팀의 프로그래밍 담당으로 전시에 참여했습니다. 현장에서 관람객에게 게임을 설명하고 직접 플레이할 수 있도록 시연을 안내했습니다.</p></div><div class="implementation-media"><div class="media-gallery paired"><figure><a href="/assets/battlearena/arena-gstar-booth-2026.webp" class="image-link" data-lightbox aria-label="BattleArena 부스에서 한국어와 영어 게임 화면을 띄운 시연 PC 두 대 - 이미지 크게 보기"><img src="/assets/battlearena/arena-gstar-booth-2026.webp" alt="BattleArena 부스에서 한국어와 영어 게임 화면을 띄운 시연 PC 두 대" width="1080" height="720" loading="lazy" decoding="async"><span class="zoom-hint" aria-hidden="true"><svg class="icon icon-expand" aria-hidden="true" focusable="false"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="11" cy="11" r="8" />
+  <line x1="21" x2="16.65" y1="21" y2="16.65" />
+  <line x1="11" x2="11" y1="8" y2="14" />
+  <line x1="8" x2="14" y1="11" y2="11" />
+</svg></span></a><figcaption>BattleArena 부스의 시연 PC</figcaption></figure><figure><a href="/assets/battlearena/arena-gstar-visitors-2026.webp" class="image-link" data-lightbox aria-label="BattleArena 부스에서 관람객이 현장 안내를 받으며 게임을 플레이하는 모습 - 이미지 크게 보기"><img src="/assets/battlearena/arena-gstar-visitors-2026.webp" alt="BattleArena 부스에서 관람객이 현장 안내를 받으며 게임을 플레이하는 모습" width="1080" height="720" loading="lazy" decoding="async"><span class="zoom-hint" aria-hidden="true"><svg class="icon icon-expand" aria-hidden="true" focusable="false"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="11" cy="11" r="8" />
+  <line x1="21" x2="16.65" y1="21" y2="16.65" />
+  <line x1="11" x2="11" y1="8" y2="14" />
+  <line x1="8" x2="14" y1="11" y2="11" />
+</svg></span></a><figcaption>다른 안내자의 설명을 들으며 게임을 체험하는 관람객</figcaption></figure></div></div></div>
+  </section><div class="project-scope"><div><h3>핵심 구현 5개</h3><ol><li><a href="#combat">전투 시스템 <svg class="icon icon-down" aria-hidden="true" focusable="false"
   xmlns="http://www.w3.org/2000/svg"
   width="24"
   height="24"

@@ -134,7 +134,7 @@ function stopAnimation(container) {
   if (!image || !button) return;
   image.src = image.dataset.still;
   button.setAttribute('aria-pressed', 'false');
-  button.textContent = '애니메이션 재생';
+  button.textContent = 'GIF 재생';
 }
 document.querySelectorAll('[data-animation]').forEach(container => {
   const image = container.querySelector('[data-animation-image]');
