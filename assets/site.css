@@ -68,7 +68,9 @@ ul,ol{padding-left:22px}li+li{margin-top:10px}
 .browser-project+.browser-project{padding-top:clamp(24px,3vw,36px);border-top:1px solid var(--line)}
 .browser-project-media{grid-area:media;display:grid;gap:16px;min-width:0}
 .browser-project-media .animation-gallery{margin:0}
+.browser-project-media .animation-gallery.paired{grid-template-columns:minmax(0,1fr);gap:16px}
 .browser-project-media .animation-viewport{--media-max-height:380px}
+.browser-project-media .animation-card+.animation-card .animation-viewport{--media-max-height:230px}
 .browser-project-media .media-gallery .image-link{height:clamp(130px,19vw,212px)}
 .browser-project-media .media-gallery .image-link img{max-height:100%}
 .browser-project figcaption{color:var(--muted)}
@@ -84,6 +86,9 @@ ul,ol{padding-left:22px}li+li{margin-top:10px}
 .browser-project-features dd{margin:2px 0 0;color:var(--muted)}
 .browser-project-features .code-links{margin-top:4px;font-size:13px}
 .browser-project-contribution{color:var(--muted)}
+.browser-project-benchmark{display:grid;gap:8px;color:var(--muted);font-size:13px}
+.browser-project-benchmark .scan-table{margin:0}
+.browser-project-benchmark>a{justify-self:start;text-decoration:underline;text-underline-offset:3px}
 .browser-project-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
 .browser-project-actions .button{gap:10px;padding-inline:14px}
 @media(max-width:760px){.browser-project{grid-template:"intro" "media" "copy" / minmax(0,1fr)}}

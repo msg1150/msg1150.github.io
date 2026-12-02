@@ -50,6 +50,7 @@ function renderBrowserProjects() {
   const cards = browserProjects.map(project => {
     const features = project.features.map(({title, text, links}) => `<div><dt>${e(title)}</dt><dd>${e(text)}${codeLinks(project, links)}</dd></div>`).join('');
     const source = ext(project.repository, 'GitHub 코드', 'button button-outline');
+    const benchmark = project.benchmark;
     return `<article class="browser-project" id="project-${e(project.slug)}">
       <div class="browser-project-intro">
         <p class="eyebrow">${e(project.category)}</p>
@@ -61,7 +62,12 @@ function renderBrowserProjects() {
       <div class="browser-project-media">${mediaContent(project, project)}</div>
       <div class="browser-project-copy">
         <dl class="browser-project-features">${features}</dl>${project.contribution ? `
-        <p class="browser-project-contribution">${e(project.contribution)}</p>` : ''}
+        <p class="browser-project-contribution">${e(project.contribution)}</p>` : ''}${benchmark ? `
+        <div class="browser-project-benchmark">
+          ${scanTable(benchmark)}
+          <p>${e(benchmark.note)}</p>
+          ${ext(benchmark.source, '측정 기록 보기')}
+        </div>` : ''}
       </div>
     </article>`;
   }).join('');

@@ -9,6 +9,19 @@
     "playLabel": "OpenWorld 플레이 (PC)",
     "repository": "https://github.com/msg1150/OpenWorld",
     "codeRevision": "3d62439d5cc6f24821f1a4b016c257f7418c1aec",
+    "benchmark": {
+      "caption": "2026.11.30 고정 경로 비교 / Firefox + WebGPU / 경로별 8초, 비교 1회",
+      "headers": ["측정 항목", "Babylon.js 기본", "커스텀 Frame Graph"],
+      "rows": [
+        ["평균 프레임 시간", "4.21 ms", "4.25 ms"],
+        ["평균 FPS", "237.8", "235.3"],
+        ["p95 프레임 시간", "5 ms", "5 ms"],
+        ["p99 프레임 시간", "6 ms", "7 ms"],
+        ["평균 CPU 작업 시간", "1.66 ms", "2.63 ms"]
+      ],
+      "note": "평균 프레임 시간은 비슷했고, 커스텀 경로에서 CPU 작업 시간이 더 길었습니다. CPU 작업 시간은 JavaScript 업데이트와 렌더 제출에 걸린 시간입니다.",
+      "source": "https://msg1150.github.io/ai-game-maker-portfolio/projects/openworld/#render-benchmark"
+    },
     "animations": [{
       "title": "호숫가 이정표 탐험",
       "file": "openworld-landmark-20261130.gif",
@@ -64,6 +77,14 @@
     "codeRevision": "a706985a11aa5bac1e1136b2f705c3d7635ea04c",
     "contribution": "풀이 가능성, 후보 메모, 점수 규칙을 직접 정하고 ChatGPT와 구현했습니다.",
     "animations": [{
+      "title": "같은 칸의 수식 점수 개선",
+      "file": "formudoku-score.gif",
+      "poster": "formudoku-score-poster.webp",
+      "width": 960,
+      "height": 662,
+      "alt": "같은 칸에서 첫 수식으로 300점을 받고 더 높은 점수의 수식을 제출해 400점이 추가되는 시연",
+      "caption": "같은 칸에서 두 수식이 모두 4를 만듭니다. 두 번째 수식의 점수가 700점이면, 이미 받은 300점을 빼고 400점만 추가합니다."
+    }, {
       "title": "캐주얼 모드의 정답과 오답 처리",
       "file": "formudoku-number-rules-20261124.gif",
       "poster": "formudoku-number-rules-poster-20261124.webp",
